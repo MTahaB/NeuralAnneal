@@ -1,0 +1,35 @@
+[
+  {
+    "n": 20,
+    "seed": 4,
+    "method": "greedy",
+    "quality": 0.9833333333333333,
+    "energy": -59.0,
+    "reference_energy": -60.0,
+    "reference_status": "optimal",
+    "inference_evaluations": 1631,
+    "training_evaluations": 0
+  },
+  {
+    "n": 20,
+    "seed": 4,
+    "method": "sa",
+    "quality": 1.0,
+    "energy": -60.0,
+    "reference_energy": -60.0,
+    "reference_status": "optimal",
+    "inference_evaluations": 4117,
+    "training_evaluations": 0
+  },
+  {
+    "n": 20,
+    "seed": 4,
+    "method": "neural",
+    "quality": 0.9833333333333333,
+    "energy": -59.0,
+    "reference_energy": -60.0,
+    "reference_status": "optimal",
+    "inference_evaluations": 4117,
+    "training_evaluations": 9600
+  }
+]

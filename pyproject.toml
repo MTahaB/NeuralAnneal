@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "neural-anneal"
+version = "0.1.0"
+description = "Autoregressive Transformer samplers for QUBO optimization"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "NeuralAnneal contributors"}]
+dependencies = [
+  "torch>=2.2",
+  "numpy>=1.26",
+  "networkx>=3.2",
+  "pandas>=2.1",
+  "matplotlib>=3.8",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+solver = ["ortools>=9.9"]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[project.scripts]
+neural-anneal = "neural_anneal.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/neural_anneal"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+

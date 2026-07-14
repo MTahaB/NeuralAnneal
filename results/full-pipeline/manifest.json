@@ -1,0 +1,83 @@
+{
+  "stages": {
+    "01_data": {
+      "status": "complete",
+      "completed_at": "2026-07-14T14:36:28.016028+00:00",
+      "wall_seconds": 0.2807513000443578
+    },
+    "02_ablation": {
+      "status": "complete",
+      "completed_at": "2026-07-14T14:41:56.547637+00:00",
+      "wall_seconds": 328.53007219999563
+    },
+    "03_budget": {
+      "status": "complete",
+      "completed_at": "2026-07-14T14:42:49.271069+00:00",
+      "wall_seconds": 52.72142529999837
+    },
+    "04_scaling": {
+      "status": "running",
+      "started_at": "2026-07-14T14:42:49.273369+00:00"
+    }
+  },
+  "profile": "full",
+  "seed": 0,
+  "threads": 4,
+  "config": {
+    "model": {
+      "d_model": 64,
+      "n_heads": 4,
+      "n_layers": 2
+    },
+    "scaling_model": {
+      "d_model": 48,
+      "n_heads": 4,
+      "n_layers": 2
+    },
+    "main_n": 20,
+    "steps": 400,
+    "batch_size": 64,
+    "budgets": [
+      64,
+      256,
+      1024,
+      4096,
+      16384
+    ],
+    "scaling_sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "scaling_seeds": 8,
+    "scaling_steps": 150,
+    "scaling_budget": 4096,
+    "amortized_n": 20,
+    "amortized_counts": [
+      16,
+      64,
+      256
+    ],
+    "amortized_steps": [
+      200,
+      400,
+      800
+    ],
+    "amortized_budget": 1024,
+    "held_out_instances": 10,
+    "best_of_k": [
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048,
+      4096
+    ],
+    "portfolio_n": 24,
+    "solver_time_limit": 60.0
+  },
+  "started_at": "2026-07-14T14:36:27.733328+00:00"
+}

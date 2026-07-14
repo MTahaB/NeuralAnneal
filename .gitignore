@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+build/
+dist/
+data/generated/
+
+# Results: the committed sweep keeps figures, tables, and summaries.
+# Checkpoints, generated tensors, and logs are regenerable and stay local.
+results/*
+!results/.gitkeep
+!results/full-pipeline/
+results/full-pipeline/checkpoints/
+results/full-pipeline/data/
+results/full-pipeline/*.log

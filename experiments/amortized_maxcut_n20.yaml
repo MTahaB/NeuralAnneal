@@ -1,0 +1,18 @@
+problem: maxcut
+n: 20
+family: er
+instances: 2000
+held_out_instances: 200
+seed: 0
+model:
+  d_model: 64
+  n_heads: 4
+  n_layers: 2
+training:
+  steps: 2000
+  instances_per_step: 128
+  learning_rate: 0.0003
+  temperature:
+    schedule: geometric
+    start: 2.0
+    end: 0.01
